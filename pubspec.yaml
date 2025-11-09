@@ -1,0 +1,30 @@
+name: doctor
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.1 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  url_launcher: ^6.2.6        # For calling doctors
+  hive: ^2.2.3                # ✅ For local storage (works on web + mobile)
+  hive_flutter: ^1.1.0        # ✅ Flutter adapter for Hive
+  path: ^1.9.0                # For file paths (still useful for Hive on mobile)
+  sqflite: ^2.2.8+3           # ✅ SQLite for Android/iOS (mobile)
+  intl: ^0.18.1               # Optional: for formatting date/time if needed
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
